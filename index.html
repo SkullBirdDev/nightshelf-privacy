@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nightshelf – Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      background: #1d090b;
+      color: #f4e9d5;
+      font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 24px 72px; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
+    h1 { font-size: 34px; margin: 0 0 6px; }
+    h2 { font-size: 22px; margin: 36px 0 10px; color: #e0b868; }
+    .meta { color: #cbb5a0; margin: 0 0 28px; }
+    a { color: #e0b868; }
+    a:focus-visible { outline: 2px solid #e0b868; outline-offset: 2px; }
+    .summary {
+      background: #3a0f18;
+      border: 1.5px solid #7a4a50;
+      
+      border-radius: 14px;
+      padding: 16px 20px;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid #7a4a50; }
+    th { color: #e0b868; font-weight: 600; }
+    code { background: #3a0f18; padding: 1px 6px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Nightshelf – Privacy Policy</h1>
+    <p class="meta">Chrome extension by Lisa Moody (SkullBirdDev) · Last updated 28 December 2026</p>
+
+    <div class="summary">
+      <strong>In short:</strong> your library stays on your own computer. Nothing is sent to the developer. The only thing that leaves your browser is a book's title or author, or what you type into the book search, which goes to Open Library and Google Books to look the book up. There are no accounts, no adverts and no analytics.
+    </div>
+
+    <h2>What is stored, and where</h2>
+    <p>Everything below is kept on your device only, in Chrome's extension storage (<code>chrome.storage.local</code>).</p>
+    <table>
+      <thead><tr><th scope="col">Data</th><th scope="col">Why</th></tr></thead>
+      <tbody>
+        <tr><td>The books you add, with their pages, dates, ratings, notes, quotes, series and genre</td><td>To show your bookcase, lists and diary</td></tr>
+        <tr><td>The days and minutes you have read</td><td>For your streak and your year in books</td></tr>
+        <tr><td>Your goals, reminder days and time, text size and other options</td><td>To remember your choices and send reminders</td></tr>
+        <tr><td>The names you give your libraries</td><td>To tell them apart if you have more than one</td></tr>
+      </tbody>
+    </table>
+
+    <h2>What is sent, and to whom</h2>
+    <p>Nightshelf looks books up in two public book databases, <strong>Open Library</strong> (run by the Internet Archive) and <strong>Google Books</strong> (run by Google). It contacts them when you:</p>
+    <ul>
+      <li>search for a book: the words you typed are sent to both</li>
+      <li>add a book that has no genre, or press "Find missing genres": the title and author are sent to Open Library</li>
+      <li>open a book that has no cover yet: the title and author are sent to both</li>
+      <li>open a book that has a cover: the picture is loaded from whichever of the two it came from</li>
+    </ul>
+    <p>Like any website you visit, they can see your internet (IP) address when this happens. Your ratings, notes, quotes, dates and reading history are never sent. Their own privacy policies apply: <a href="https://archive.org/about/terms.php">Internet Archive</a> and <a href="https://policies.google.com/privacy">Google</a>. Nightshelf is not connected with either of them.</p>
+
+    <h2>What is never done</h2>
+    <ul>
+      <li>No data is sent to the developer</li>
+      <li>No data is sold, or used for advertising</li>
+      <li>No analytics, tracking or cookies are added by Nightshelf</li>
+      <li>Nightshelf does not read or change the websites you visit</li>
+    </ul>
+
+    <h2>Your control</h2>
+    <p>You can edit or delete any book or library at any time. "Copy my books" puts a copy on your clipboard only, for you to paste where you choose. You can add books by hand without searching, although Nightshelf will still look up the genre if you leave it empty. Uninstalling Nightshelf deletes everything it has stored.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>sidePanel</strong>: to open Nightshelf beside the page you are on</li>
+      <li><strong>storage</strong> and <strong>unlimitedStorage</strong>: to keep your library on your device, however big it gets</li>
+      <li><strong>alarms</strong> and <strong>notifications</strong>: to show the reminders you turn on, and tell you when the reading candle has burned down</li>
+      <li><strong>offscreen</strong>: to play the candle's bell when Nightshelf is closed</li>
+    </ul>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the updated version will be posted on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:SkullBirdDev@gmail.com">SkullBirdDev@gmail.com</a></p>
+  </main>
+</body>
+</html>
